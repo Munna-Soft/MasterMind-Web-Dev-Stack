@@ -1,3 +1,7 @@
+<!-- GitAds-Verify: MPD6KEEPPE16B1YYH2BNNMBUAJ3ZPBHA -->
+## GitAds Sponsored
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=munna-soft/MasterMind-Web-Dev-Stack@github)](https://gitads.dev/v1/ad-track?source=munna-soft/MasterMind-Web-Dev-Stack@github)
+
 # MasterMind Web Dev Stack 🚀
 
 Developed by **Munna MasterMind**, this is a curated, high-performance extension pack designed to transform VS Code into a powerhouse for modern web development. Whether you are building simple websites or complex enterprise-level applications, this pack ensures you have the right tools at your fingertips.
@@ -57,3 +61,6 @@ If you find this pack helpful, please consider leaving a ⭐ on the [Marketplace
 
 ---
 *Maintained with ❤️ for the Developer Community.*
+
+<!-- GitAds-Verify: MPD6KEEPPE16B1YYH2BNNMBUAJ3ZPBHA -->
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=munna-soft/MasterMind-Web-Dev-Stack@github)](https://gitads.dev/v1/ad-track?source=munna-soft/MasterMind-Web-Dev-Stack@github)
