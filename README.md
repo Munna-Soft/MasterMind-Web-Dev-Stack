@@ -3,64 +3,76 @@
 [![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=munna-soft/MasterMind-Web-Dev-Stack@github)](https://gitads.dev/v1/ad-track?source=munna-soft/MasterMind-Web-Dev-Stack@github)
 
 # MasterMind Web Dev Stack 🚀
+    VS Code Extension Pack for HTML, CSS, JavaScript, PHP, Laravel, Tailwind, Vue developers
 
-Developed by **Munna MasterMind**, this is a curated, high-performance extension pack designed to transform VS Code into a powerhouse for modern web development. Whether you are building simple websites or complex enterprise-level applications, this pack ensures you have the right tools at your fingertips.
+[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/munna-mastermind.mastermind-web-dev-stack?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=munna-mastermind.mastermind-web-dev-stack)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/munna-mastermind.mastermind-web-dev-stack?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=munna-mastermind.mastermind-web-dev-stack)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 
+**MasterMind Web Dev Stack** is the ultimate, all-in-one extension bundle curated specifically for full-stack developers. Whether you are building sleek front-ends with **Vue** and **Tailwind** or robust back-ends with **PHP** and **Laravel**, this pack ensures you have every essential tool at your fingertips.
 
-## 🌟 Why This Pack?
-Setting up a new development environment can be tedious. This bundle eliminates the guesswork by providing a hand-picked collection of the most essential extensions for **Frontend**, **Backend**, and **Database** management. It’s optimized for speed, code quality, and a seamless developer experience.
+Created and maintained by **Munna MasterMind**, this stack is designed to optimize your workflow, improve code quality, and boost productivity.
 
-## 🛠 Features & What's Included
-This pack focuses on the core pillars of modern web development:
+## 🛠 What's Inside?
 
-### 🎨 Frontend Excellence
-* **HTML & CSS:** Auto-closing tags, renaming, and advanced IntelliSense for lightning-fast UI building.
-* **Tailwind CSS:** Comprehensive IntelliSense and class sorting for rapid styling.
-* **JavaScript & Vue.js:** Snippets and syntax highlighting for modern JS frameworks and Vue components.
+This extension pack includes carefully selected tools for a seamless development experience:
 
-### 🐘 Powerful Backend (PHP & Laravel)
-* **PHP Intelephense:** High-performance code completion and error detection.
-* **Laravel Suite:** Advanced support for Blade templates, Artisan commands, and Eloquent models.
-* **Namespace Resolver:** Automatically import and organize PHP namespaces.
+### 🐘 PHP & Laravel Ecosystem
+* **Intelephense & PHP Tools:** High-performance code completion and static analysis.
+* **Laravel Extra Intellisense:** Advanced autocompletion for Laravel-specific logic.
+* **Laravel Blade Snippets & Formatter:** Everything you need for beautiful Blade templates.
+* **Artisan & Namespace Resolver:** Run commands and fix namespaces effortlessly.
+* **PHP Debug (Xdebug):** Professional debugging support.
 
-### 🗄️ Database & Environment
-* **MySQL Management:** Manage your databases directly within VS Code.
-* **DotENV:** Clear syntax highlighting for environment configuration files.
+### 🎨 Frontend & Design
+* **Tailwind CSS IntelliSense:** Intelligent autocomplete for utility classes.
+* **Vue (Vetur) & Snippets:** The modern way to build Vue.js applications.
+* **HTML/CSS Support:** Class completion, CSS Peek, and Auto Rename tags.
+* **Color Highlight:** Instantly visualize colors in your code.
 
-### 💎 Productivity & Aesthetics
-* **Prettier:** Industry-standard code formatting.
-* **Live Server:** Instant browser previews.
-* **Icon Theme:** A clean, professional look for your project directory.
+### ⚙️ Productivity & Automation
+* **GitHub Copilot Chat:** AI-powered assistance directly in your editor.
+* **Thunder Client:** Lightweight Rest API Client for testing your endpoints.
+* **GitLens:** Supercharge your Git capabilities.
+* **Live Server:** Real-time browser reloading for static and dynamic pages.
+* **Error Lens:** Highlighting errors and warnings directly on the line.
 
----
+### 💎 Aesthetics & UI
+* **Dracula Theme:** A dark theme for speculative-fiction fans and high-productivity coders.
+* **Material Icon Theme:** Beautiful icons for your file tree.
+* **Indent Rainbow:** Making indentation easy to read.
 
-## 🎯 Who Is This For?
-* **Laravel Developers:** Who want a "ready-to-go" environment for PHP, Laravel and Vue.
-* **Full-Stack Engineers:** Working with Vue.js, Tailwind, and MySQL.
-* **Beginners:** Who want to avoid the confusion of choosing the right extensions.
-* **Freelancers:** Who need to set up a professional environment quickly on new machines.
+## 🚀 Getting Started
 
----
+1. Open **VS Code**.
+2. Go to the **Extensions** view (`Ctrl+Shift+X`).
+3. Search for **"MasterMind Web Dev Stack"**.
+4. Click **Install**.
+5. Restart VS Code (optional but recommended) to let all configurations sync.
 
-## 🚀 How to Use
-1.  Open **VS Code**.
-2.  Go to the **Extensions** view (`Ctrl+Shift+X`).
-3.  Search for **"MasterMind Web Dev Stack"**.
-4.  Click **Install**.
-5.  *Optional:* Restart VS Code to ensure all features are fully activated.
+## 📦 Extension Pack Details
 
----
+This pack automatically installs over **50+ extensions** to transform your VS Code into a powerhouse. It covers:
+- **Languages:** HTML, CSS, JavaScript, PHP, SQL.
+- **Frameworks:** Laravel, Vue.js, Tailwind CSS.
+- **Databases:** MySQL, JDBC support via DBClient.
+- **Utilities:** Code Runner, Prettier, ESLint, SVG Preview, and many more.
 
-## 💬 Feedback & Support
-If you find this pack helpful, please consider leaving a ⭐ on the [Marketplace](https://marketplace.visualstudio.com/). 
+## 🤝 Contributing & Feedback
+
+If you have suggestions for new extensions to be added to this stack or find any issues, feel free to contribute to the repository! If you find this pack helpful, please consider leaving a good review and ⭐ on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=munna-mastermind.mastermind-web-dev-stack). 
 
 **Connect with the Developer:**
 - **Name:** Munna MasterMind
 - **Facebook:** [Munna MasterMind](https://facebook.com/The.Munna)
+* **GitHub:** [MasterMind Web Dev Stack](https://github.com/Munna-Soft/MasterMind-Web-Dev-Stack.git)
 - **Role:** Full-Stack Developer & Professional Freelancer
 
----
-*Maintained with ❤️ for the Developer Community.*
+## License
+Distributed under the **MIT License**. See `LICENSE` for more information.
+
+**Happy Coding!** ✨
 
 <!-- GitAds-Verify: MPD6KEEPPE16B1YYH2BNNMBUAJ3ZPBHA -->
+## GitAds Sponsored
 [![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=munna-soft/MasterMind-Web-Dev-Stack@github)](https://gitads.dev/v1/ad-track?source=munna-soft/MasterMind-Web-Dev-Stack@github)
